@@ -3,4 +3,3 @@ chromadb
 langchain-openai
 python-dotenv
 sentence-transformers
-subprocess  # not needed, but good to be explicit
