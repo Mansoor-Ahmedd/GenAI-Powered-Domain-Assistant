@@ -2,5 +2,5 @@ streamlit
 chromadb
 langchain-openai
 python-dotenv
-sentence-transfor
+sentence-transformers
 subprocess  # not needed, but good to be explicit
